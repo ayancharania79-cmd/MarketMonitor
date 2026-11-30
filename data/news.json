@@ -257,5 +257,12 @@
     "summary": "Stocks swung sharply Wednesday Nov25 (the last full session before the Thanksgiving holiday): the S&P 500 fell as much as 3.2% and the Nasdaq more than 4% intraday before clawing back most of the losses to close at S&P 7,182.78 (-0.25%), Nasdaq Composite 23,585.80 (-0.62%), while the Dow actually finished higher at 50,182.95 (+0.33%). AI leaders Nvidia, Oracle and Micron weighed on the headline indexes even as most S&P 500 stocks rose (S&P MidCap 400 +1.23%, Russell 2000 +0.71%), underscoring the market's continued split between AI-megacap jitters and broader strength. Year-to-date the S&P 500 is up 4.9% and the Dow 4.4%. US markets were closed Thursday for Thanksgiving and close early (1pm ET) Friday Nov27. Confirmed via multiple independent sources (theweekendspread, cappnotes, portfolio-terminal, swingfolio) agreeing closely on the closing levels; a same-day Yahoo figure matching the prior session's (Nov24) close was identified and not used.",
     "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211718440.html",
     "date": "2026-11-25"
+  },
+  {
+    "ticker": "MARKET", "exchange": "", "company": "Black Friday rally caps the market's best week since October 2022",
+    "headline": "Dow jumps 591 points (+1.18%), S&P +1.6%, Nasdaq +2.3% in a Black Friday half-day session, capping the market's best week since October 2022 -- though November is still a losing month",
+    "summary": "Stocks rallied in Friday Nov27's holiday-shortened session (ended 1pm ET): the Dow Jones gained 591.99 points (+1.18%) to 50,774.94, the S&P 500 rose 1.60% to 7,297.49, and the Nasdaq Composite added 543.70 points (+2.31%) to 24,129.50. Amazon led the Dow's gainers (holiday-demand optimism), followed by Caterpillar and Cisco. For the week, the Dow gained 5.46%, the S&P 500 5.60%, and the Nasdaq 6.68% -- the market's best week since October 2022. Despite the rebound, November as a whole remains a losing month: the S&P 500 is down 3.7% for the month, the Nasdaq down 5.1%, and the Dow down 1.9%, reflecting the severe mid-month AI/chip correction (Nov17-20) that the Nvidia-reinstatement rally (Nov23) and this week's gains have only partly offset. Confirmed via multiple independent sources (TradingView/Seeking Alpha, 24/7 Wall St, BigGo Finance, OKX) agreeing closely on the closing levels and weekly/monthly context.",
+    "url": "https://finance.biggo.com/news/94218d89-8592-4b2f-a61c-1e75d032506d",
+    "date": "2026-11-27"
   }
 ]
