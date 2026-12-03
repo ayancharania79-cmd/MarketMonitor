@@ -349,5 +349,14 @@
     "summary": "Stocks rose in Monday Nov30's session, the last trading day of November: the Dow Jones added 48.79 points (+0.10%) to 50,823.73, the S&P 500 gained 0.65% to 7,344.73, and the Nasdaq Composite jumped 349.71 points (+1.45%) to 24,479.21, its first two-day winning streak in three weeks. Technology and chip shares led the rebound (Micron among the gainers; Alphabet +7.35%), while Apple and Microsoft slipped. Despite the bounce, the rally did not erase November's losses: for the month, the S&P 500 fell 3.10%, the Nasdaq Composite fell 3.77%, and the Dow fell 1.83% -- reflecting the severe mid-month AI/chip correction (Nov17-20) and the Nvidia Huang-resignation/reinstatement saga, only partly offset by the Nvidia-reinstatement rally (Nov23) and the Black Friday week rebound. Confirmed via multiple independent sources (Fox Business, journalarta.com, Stock Market Watch's Nightly Digest) agreeing closely on the closing levels.",
     "url": "https://www.foxbusiness.com/markets/stocks-11-30-2026",
     "date": "2026-11-30"
+  },
+  {
+    "ticker": "MARKET",
+    "exchange": "",
+    "company": "Wall Street extends its rally into December",
+    "headline": "Dow notches a 6th straight gain (+0.22%) and Nasdaq jumps 1.31% on Dec1 as Nvidia's new AI model rollout lifts chip shares",
+    "summary": "Stocks extended Monday Nov30's rebound into the first trading day of December: the Dow Jones rose 0.22% to 50,935.33 (its sixth consecutive gain), the S&P 500 added 0.81% to 7,404.20, and the Nasdaq Composite jumped 1.31% (about 320 points) to 24,800.05. Nvidia helped lead the advance after rolling out new AI models, extending the chip-sector rebound that began with Monday's rally. The VIX fell further to 19.26 (-12.3%), signaling easing volatility after the mid-November correction. Confirmed via two independent sources (Stock Market Watch's Nightly Digest and a Finviz/Barchart-syndicated recap) agreeing closely on index levels and the tech-led narrative.",
+    "url": "https://stockmarketwatch.com/digest/2026-12-01",
+    "date": "2026-12-01"
   }
 ]
