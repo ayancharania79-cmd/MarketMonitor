@@ -394,5 +394,23 @@
     "summary": "Stocks fell sharply Friday Dec4: the S&P 500 dropped 1.47% (108.91 points) to 7,297.07, the Nasdaq Composite fell 2.37% to 24,186.78, and the Dow Jones eased 0.77% to 50,760.79. Nvidia was the primary driver, falling roughly 7.7-7.8% to ~$138.92 on reports the chipmaker was delaying a 10-Q SEC filing, reigniting AI-valuation jitters; Microsoft fell 3.7% and Tesla fell 3.3% in sympathy. Within the S&P 500, more individual stocks rose than fell, underscoring that the index-level losses were concentrated in a handful of mega-cap AI/chip names rather than broad-based weakness. On the data front, the delayed November jobs report showed the unemployment rate easing to 4.0% from 4.1% with average hourly earnings up 0.2% (below the 0.3% forecast); a separate report described November payrolls falling by 6,000 on transport/retail job cuts. Despite the weekly reversal, the S&P 500 remains up almost 7% for 2026 year-to-date. Confirmed via multiple independent sources (La Nacion/AP wire, journalarta.com, Benzinga).",
     "url": "https://journalarta.com/en/2026/12/05/nasdaq-composite-falls-2-37-as-chip-stocks-slide-at-friday-close/",
     "date": "2026-12-04"
+  },
+  {
+    "ticker": "TD",
+    "exchange": "TSX",
+    "company": "The Toronto-Dominion Bank",
+    "headline": "TD Bank misses Q4 adjusted EPS estimates ($2.44 vs $2.49 consensus) despite 12% YoY adjusted EPS growth; raises dividend and sets ambitious fiscal 2027/2029 targets",
+    "summary": "TD reported fiscal Q4 2026 results (quarter ended Oct31, reported Dec3, 2026): adjusted EPS of $2.44 missed the $2.49 consensus (S&P Capital IQ/LSEG), even though adjusted EPS still rose 12% YoY. Reported net income was ~$4.2 billion ($2.43/share), up from $3.28B a year ago. TD raised its quarterly dividend by $0.04 to $1.16/share and unveiled fiscal 2027 targets (adjusted ROE 15%+, adjusted diluted EPS growth 8-10%, $10B+ in planned buybacks). Canadian personal and commercial banking earned $2.03B (+9%) on record revenue of $5.64B. CEO Raymond Chun reiterated that U.S. anti-money-laundering remediation remains the bank's top priority. The stock fell to C$160.19 by Dec4 (down from C$178.93 Nov4, roughly -10.5%), reflecting the earnings miss and ongoing AML-remediation overhang. Confirmed via multiple independent sources (BNN Bloomberg, Investment Executive, Cantech Letter, FF News).",
+    "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/03/td-raises-dividend-reports-420b-qq4-profit-up-from-328b-a-year-ago/",
+    "date": "2026-12-03"
+  },
+  {
+    "ticker": "NA",
+    "exchange": "TSX",
+    "company": "National Bank of Canada",
+    "headline": "National Bank beats Q4 estimates, profit up 19% YoY, raises dividend and unveils new 3-year growth plan",
+    "summary": "National Bank of Canada reported fiscal Q4 2026 results (quarter ended Oct31, reported Dec4, 2026): adjusted EPS of $3.29 beat the $3.26 consensus (LSEG). Net income rose to ~$1.26B ($3.13/share reported), up 19% from $1.06B a year earlier, on revenue of $3.95B (up from $3.70B). The bank raised its quarterly dividend by $0.11 to $1.43/share and unveiled a new 3-year strategic plan targeting ~12% adjusted EPS growth. Full-year net income was $5.05B (+26%), with CEO Laurent Ferreira noting the bank exceeded its 2026 annual guidance. The stock rose 2.41% on earnings day itself but remains down from its Nov11 level (C$217.22) to C$206.93 by Dec4, a multi-week decline of about -4.7% unrelated to the earnings beat. Confirmed via multiple independent sources (BNN Bloomberg, CP24, Investment Executive, Advisor.ca).",
+    "url": "https://bnnbloomberg.ca/business/company-news/2026/12/04/national-bank-reports-q4-profit-up-19-per-cent-from-year-ago-raises-dividend",
+    "date": "2026-12-04"
   }
 ]
