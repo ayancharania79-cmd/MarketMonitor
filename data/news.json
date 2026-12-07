@@ -376,5 +376,23 @@
     "summary": "Brookfield Infrastructure completed its previously announced corporate simplification on Nov19, 2026: unitholders of Brookfield Infrastructure Partners L.P. (TSX/NYSE: BIP.UN) and shareholders of Brookfield Infrastructure Corporation (BIPC) exchanged their units/shares 1-for-1 into a single new entity, Brookfield Infrastructure Partners Inc. (\"BIP Inc.\"), which began trading on both the NYSE and TSX under the ticker \"BIP\" on/about Nov23, 2026. The old BIP.UN line is now delisted. The board declared a quarterly dividend of US$0.455/share, payable Dec31, 2026 to holders of record as of Nov30, 2026, and the TSX accepted BIP Inc.'s renewed normal-course issuer bid (up to 10% of public float) announced Nov30. This dashboard's data files were updated to track the new \"BIP\" ticker going forward (previously BIP.UN); no change to the underlying economic holding, this is purely a corporate-structure/ticker change. Confirmed via Brookfield's own press release (bip.brookfield.com), an SEC Form 6-K filing, and finviz.",
     "url": "https://bip.brookfield.com/stock-information/proposed-simplification",
     "date": "2026-11-19"
+  },
+  {
+    "ticker": "MARKET",
+    "exchange": "",
+    "company": "Dow's 8-session win streak ends as chip/cyber stocks diverge from the index",
+    "headline": "Dow slips 0.20% on Dec3, ending an 8-day winning streak, even as chip and cybersecurity stocks rallied -- Nvidia CEO testifies before the Senate",
+    "summary": "The Dow Jones fell 100.45 points (-0.20%) to 51,156.87 on Thursday Dec3, ending an eight-session winning streak, while the S&P 500 edged up 0.06% to 7,405.98 (confirmed via FRED/St. Louis Fed data) and the Nasdaq Composite rose 0.34% to 24,773.02. The divergence reflected a rally in chip and cybersecurity stocks (on AI-encryption-related themes) that the price-weighted, only-30-stock Dow largely missed. Jensen Huang's Senate testimony (following his earlier House testimony Dec1) continued to dominate sentiment ahead of the November jobs report. Markets were pricing a ~93-95% probability of a 25bp Fed rate hike at the Dec9 FOMC meeting. Confirmed via multiple independent sources (ad-hoc-news.de, Xinhua, journalarta.com, FRED).",
+    "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dow-jones-closed-thursday-at-51-156-87-down-0-20/70634523",
+    "date": "2026-12-03"
+  },
+  {
+    "ticker": "MARKET",
+    "exchange": "",
+    "company": "AI selloff erases the week's gains as Nvidia tumbles on 10-Q filing delay report",
+    "headline": "S&P falls 1.5%, Nasdaq -2.4% on Dec4 as Nvidia plunges ~7.7-7.8% on a reported 10-Q filing delay, wiping out the week's gains",
+    "summary": "Stocks fell sharply Friday Dec4: the S&P 500 dropped 1.47% (108.91 points) to 7,297.07, the Nasdaq Composite fell 2.37% to 24,186.78, and the Dow Jones eased 0.77% to 50,760.79. Nvidia was the primary driver, falling roughly 7.7-7.8% to ~$138.92 on reports the chipmaker was delaying a 10-Q SEC filing, reigniting AI-valuation jitters; Microsoft fell 3.7% and Tesla fell 3.3% in sympathy. Within the S&P 500, more individual stocks rose than fell, underscoring that the index-level losses were concentrated in a handful of mega-cap AI/chip names rather than broad-based weakness. On the data front, the delayed November jobs report showed the unemployment rate easing to 4.0% from 4.1% with average hourly earnings up 0.2% (below the 0.3% forecast); a separate report described November payrolls falling by 6,000 on transport/retail job cuts. Despite the weekly reversal, the S&P 500 remains up almost 7% for 2026 year-to-date. Confirmed via multiple independent sources (La Nacion/AP wire, journalarta.com, Benzinga).",
+    "url": "https://journalarta.com/en/2026/12/05/nasdaq-composite-falls-2-37-as-chip-stocks-slide-at-friday-close/",
+    "date": "2026-12-04"
   }
 ]
