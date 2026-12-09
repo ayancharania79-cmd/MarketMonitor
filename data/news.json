@@ -421,5 +421,14 @@
     "summary": "Stocks fell for a second straight session Monday Dec7, heading into the Fed's Dec8-9 FOMC meeting: the S&P 500 dropped 1.0% (74.53 points) to 7,222.54, the Dow Jones fell 0.7% (340.18 points) to 50,420.61, and the Nasdaq Composite fell 1.49% to 23,826.04 (VIX rose 7.3% to 23.26). Nvidia remained the heaviest drag on the S&P following its reported 10-Q filing delay (first cycle's news), while Tesla fell after ending merger talks with SpaceX. Markets were widely pricing a 25bp rate move at the FOMC decision due Dec9. Confirmed via two independent sources (La Nacion/AP wire, Stock Market Watch's Nightly Digest) agreeing on both closing levels.",
     "url": "https://stockmarketwatch.com/digest/2026-12-07",
     "date": "2026-12-07"
+  },
+  {
+    "ticker": "MARKET",
+    "exchange": "",
+    "company": "Fed hikes rates a second time in 2026, to 4.00%-4.25%, signaling more to come in 2027",
+    "headline": "FOMC raises rates 25bp to 4.00%-4.25% in a unanimous vote; Chair Warsh signals two more hikes are likely in 2027, stocks slip on the hawkish tone",
+    "summary": "The Federal Reserve raised its federal funds target range by 25 basis points to 4.00%-4.25% on Dec9, 2026, in a unanimous (reported as 12-0) vote -- the second hike of 2026 following September's unanimous 25bp move to 3.75%-4.00% (the Fed had held steady at the Oct28 meeting, 10-2, with two governors dissenting in favor of a hike then). Chair Kevin Warsh said the move removes a 'second dose of accommodation' from the economy, and the Fed's updated dot plot signals further tightening: roughly half of officials see two more hikes in 2027, with a notable bloc expecting three. Stocks slipped intraday on the decision and Warsh's hawkish press-conference tone -- the Dow was reported down anywhere from ~0.2% to as much as ~800 points at different points in the session depending on the source and timing, with no settled closing print yet confirmed as of this writing. Futures markets subsequently priced a 66.6% probability of another hike at the Jan27, 2027 meeting. Confirmed via multiple independent, clearly Dec9-dated sources (CNBC's live-updates page, Yahoo Finance, eurasiabusinessnews.com, fattail.ai).",
+    "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+    "date": "2026-12-09"
   }
 ]
